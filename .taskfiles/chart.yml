@@ -63,7 +63,7 @@ tasks:
         helm unittest {{.CHART_DIR}}
     env:
       # renovate: datasource=github-releases depName=helm-unittest/helm-unittest
-      HELM_UNITTEST_VERSION: v1.2.1
+      HELM_UNITTEST_VERSION: v1.3.0
 
   drift:
     desc: Fail if the plugin-owned chart templates no longer match config/ (kubebuilder helm/v2-alpha)
