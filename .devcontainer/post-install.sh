@@ -159,7 +159,7 @@ curl -sSfL "https://get.helm.sh/helm-${HELM_VERSION}-linux-${ARCH}.tar.gz" \
   | tar xz --strip-components=1 -C /usr/local/bin "linux-${ARCH}/helm"
 
 # renovate: datasource=github-releases depName=helm-unittest/helm-unittest
-HELM_UNITTEST_VERSION=v1.2.1
+HELM_UNITTEST_VERSION=v1.3.0
 helm plugin install https://github.com/helm-unittest/helm-unittest --version "${HELM_UNITTEST_VERSION}" --verify=false
 
 # renovate: datasource=github-releases depName=mikefarah/yq
