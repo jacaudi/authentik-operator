@@ -149,7 +149,7 @@ echo "------------------------------------"
 # Installed unconditionally (this script runs once, on create).
 
 # renovate: datasource=github-releases depName=go-task/task
-TASK_VERSION=v3.54.0
+TASK_VERSION=v3.55.0
 curl -sSfL "https://github.com/go-task/task/releases/download/${TASK_VERSION}/task_linux_${ARCH}.tar.gz" \
   | tar xz -C /usr/local/bin task
 
