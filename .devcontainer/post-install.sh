@@ -168,7 +168,7 @@ curl -sSfLo /usr/local/bin/yq "https://github.com/mikefarah/yq/releases/download
 chmod +x /usr/local/bin/yq
 
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-GOLANGCI_LINT_VERSION=2.15.0
+GOLANGCI_LINT_VERSION=2.16.0
 curl -sSfL "https://github.com/golangci/golangci-lint/releases/download/v${GOLANGCI_LINT_VERSION}/golangci-lint-${GOLANGCI_LINT_VERSION}-linux-${ARCH}.tar.gz" \
   | tar xz --strip-components=1 -C /usr/local/bin "golangci-lint-${GOLANGCI_LINT_VERSION}-linux-${ARCH}/golangci-lint"
 
