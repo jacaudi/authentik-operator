@@ -36,7 +36,7 @@ jobs:
       # renovate: datasource=go depName=sigs.k8s.io/kind
       KIND_VERSION: v0.33.0
       # renovate: datasource=go depName=github.com/mikefarah/yq/v4
-      YQ_VERSION: v4.54.3
+      YQ_VERSION: v4.55.1
       VERSION: ${{ inputs.version }}
     steps:
       - name: Checkout
