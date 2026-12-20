@@ -163,7 +163,7 @@ HELM_UNITTEST_VERSION=v1.2.1
 helm plugin install https://github.com/helm-unittest/helm-unittest --version "${HELM_UNITTEST_VERSION}" --verify=false
 
 # renovate: datasource=github-releases depName=mikefarah/yq
-YQ_VERSION=v4.54.3
+YQ_VERSION=v4.55.1
 curl -sSfLo /usr/local/bin/yq "https://github.com/mikefarah/yq/releases/download/${YQ_VERSION}/yq_linux_${ARCH}"
 chmod +x /usr/local/bin/yq
 
