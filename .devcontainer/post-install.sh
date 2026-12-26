@@ -177,7 +177,7 @@ GOVULNCHECK_VERSION=v1.10.0
 GOBIN=/usr/local/bin go install "golang.org/x/vuln/cmd/govulncheck@${GOVULNCHECK_VERSION}"
 
 # renovate: datasource=github-releases depName=hadolint/hadolint
-HADOLINT_VERSION=v2.15.1
+HADOLINT_VERSION=v2.17.0
 case "${ARCH}" in
   amd64) HADOLINT_ASSET="hadolint-Linux-x86_64" ;;
   arm64) HADOLINT_ASSET="hadolint-Linux-arm64" ;;
